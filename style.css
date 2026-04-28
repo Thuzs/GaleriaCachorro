@@ -1,0 +1,27 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: aliceblue;
+}
+.container-pesquisa{
+    display: flex;
+}
+.container-pesquisa input{
+    flex-grow: 1;
+    padding: 12px;
+    font-size: 32px;
+}
+.container-pesquisa button{
+    font-size: 32px;
+}
+.container-galeria{
+    display: column;
+    column-count: 6;
+}
+.foto{
+    width: 100%;
+    margin-bottom: 16px;
+}
